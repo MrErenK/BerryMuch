@@ -61,9 +61,9 @@ You can add any food item and customize its nutrition values. Run /berrymuch rel
 
 ## Requirements
 
-- **Minecraft**: 1.20.6 - 1.21.8
-- **Fabric Loader**: 0.16.14+
-- **Fabric API**: Required
+- **Minecraft**: 1.20 - 1.20.4
+- **Fabric Loader**: >=0.17.2
+- **Fabric API**: >=0.83.0+1.20
 
 ## Compatibility
 

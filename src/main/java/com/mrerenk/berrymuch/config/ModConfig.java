@@ -4,7 +4,7 @@ import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;
 import com.mrerenk.berrymuch.Berrymuch;
-import com.mrerenk.berrymuch.util.ComponentCacheManager;
+import com.mrerenk.berrymuch.util.FoodCacheManager;
 import java.io.IOException;
 import java.io.InputStream;
 import java.lang.reflect.Type;
@@ -72,8 +72,8 @@ public class ModConfig {
             // Build cache for quick lookup
             config.buildCache();
 
-            // Clear component cache when config is reloaded
-            ComponentCacheManager.clearCache();
+            // Clear food cache when config is reloaded
+            FoodCacheManager.clearCache();
 
             return config;
         } catch (IOException e) {
@@ -84,7 +84,7 @@ public class ModConfig {
             ModConfig defaultConfig = loadDefaultFromResources();
             defaultConfig.save();
             // Clear cache for default config too
-            ComponentCacheManager.clearCache();
+            FoodCacheManager.clearCache();
             return defaultConfig;
         }
     }

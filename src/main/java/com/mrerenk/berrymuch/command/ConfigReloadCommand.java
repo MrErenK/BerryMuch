@@ -4,7 +4,7 @@ import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.context.CommandContext;
 import com.mrerenk.berrymuch.Berrymuch;
 import com.mrerenk.berrymuch.config.ModConfig;
-import com.mrerenk.berrymuch.util.ComponentCacheManager;
+import com.mrerenk.berrymuch.util.FoodCacheManager;
 import net.minecraft.server.command.CommandManager;
 import net.minecraft.server.command.ServerCommandSource;
 import net.minecraft.text.Text;
@@ -31,7 +31,7 @@ public class ConfigReloadCommand {
         ServerCommandSource source = context.getSource();
 
         try {
-            int oldCacheSize = ComponentCacheManager.getCacheSize();
+            int oldCacheSize = FoodCacheManager.getCacheSize();
 
             // Reload the config
             ModConfig newConfig = ModConfig.load();
